@@ -81,3 +81,14 @@ target_link_libraries(iw-build-test PRIVATE
   iw-core
 )
 
+add_executable(iw-source-test test/iw_source_test.c)
+
+target_include_directories(iw-source-test
+  PUBLIC
+  "${CMAKE_CURRENT_SOURCE_DIR}/src"
+)
+
+target_link_libraries(iw-source-test PRIVATE
+  iw-core
+)
+
